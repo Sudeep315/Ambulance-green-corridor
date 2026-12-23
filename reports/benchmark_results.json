@@ -1,0 +1,47 @@
+{
+  "training": {
+    "episodes": 8,
+    "final_episode_reward": -182.8,
+    "mean_reward": -159.07,
+    "model_path": "reinforcement_learning/models/q_table.npy"
+  },
+  "benchmark": {
+    "fixed": {
+      "policy": "fixed",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "mean_ambulance_travel_sec": 126.53,
+      "mean_vehicle_wait_sec": 6.67,
+      "mean_throughput_vph": 2029.1
+    },
+    "rl_only": {
+      "policy": "rl_only",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "mean_ambulance_travel_sec": 104.4,
+      "mean_vehicle_wait_sec": 5.6,
+      "mean_throughput_vph": 2056.4
+    },
+    "rl_corridor": {
+      "policy": "rl_corridor",
+      "seeds": [
+        11,
+        22,
+        33
+      ],
+      "mean_ambulance_travel_sec": 91.73,
+      "mean_vehicle_wait_sec": 14.6,
+      "mean_throughput_vph": 1903.6
+    },
+    "summary": {
+      "ambulance_delay_saved_sec": 34.8,
+      "ambulance_improvement_pct": 27.5
+    }
+  }
+}

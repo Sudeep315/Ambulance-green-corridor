@@ -1,0 +1,12 @@
+<edges>
+    <edge id="e_in_j1" from="in_west" to="J1_SilkBoard" numLanes="2" speed="16.67"/>
+    <edge id="e_j1_j2" from="J1_SilkBoard" to="J2_Agara" numLanes="2" speed="16.67"/>
+    <edge id="e_j2_j3" from="J2_Agara" to="J3_HSR" numLanes="2" speed="16.67"/>
+    <edge id="e_j3_out" from="J3_HSR" to="out_east" numLanes="2" speed="16.67"/>
+    <edge id="e_j1_n_in" from="j1_n" to="J1_SilkBoard" numLanes="2" speed="13.89"/>
+    <edge id="e_j1_s_out" from="J1_SilkBoard" to="j1_s" numLanes="2" speed="13.89"/>
+    <edge id="e_j2_n_in" from="j2_n" to="J2_Agara" numLanes="2" speed="13.89"/>
+    <edge id="e_j2_s_out" from="J2_Agara" to="j2_s" numLanes="2" speed="13.89"/>
+    <edge id="e_j3_n_in" from="j3_n" to="J3_HSR" numLanes="2" speed="13.89"/>
+    <edge id="e_j3_s_out" from="J3_HSR" to="j3_s" numLanes="2" speed="13.89"/>
+</edges>

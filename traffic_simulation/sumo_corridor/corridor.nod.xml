@@ -1,0 +1,13 @@
+<nodes>
+    <node id="in_west" x="0.0" y="0.0" type="priority"/>
+    <node id="J1_SilkBoard" x="350.0" y="0.0" type="traffic_light"/>
+    <node id="J2_Agara" x="950.0" y="0.0" type="traffic_light"/>
+    <node id="J3_HSR" x="1550.0" y="0.0" type="traffic_light"/>
+    <node id="out_east" x="1900.0" y="0.0" type="priority"/>
+    <node id="j1_n" x="350.0" y="250.0" type="priority"/>
+    <node id="j1_s" x="350.0" y="-250.0" type="priority"/>
+    <node id="j2_n" x="950.0" y="250.0" type="priority"/>
+    <node id="j2_s" x="950.0" y="-250.0" type="priority"/>
+    <node id="j3_n" x="1550.0" y="250.0" type="priority"/>
+    <node id="j3_s" x="1550.0" y="-250.0" type="priority"/>
+</nodes>

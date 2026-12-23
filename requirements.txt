@@ -1,0 +1,19 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+sqlalchemy>=2.0.30
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+pillow>=10.0.0
+python-multipart>=0.0.9
+httpx>=0.27.0
+websockets>=12.0
+pytest>=8.0.0
+paho-mqtt>=2.1.0
+# Optional heavy ML / SUMO dependencies (system falls back cleanly if absent)
+# ultralytics>=8.2.0
+# stable-baselines3>=2.3.0
+# sumo-rl>=1.4.5
+# traci>=1.20.0
+# psycopg2-binary>=2.9.9
